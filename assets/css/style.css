@@ -9,7 +9,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-hei
 .site-header{position:sticky;top:0;z-index:100;background:rgba(8,16,13,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
 .site-header.scrolled{border-color:var(--line);background:rgba(8,16,13,.9)}
 .header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--text)}.brand img{border-radius:10px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--text)}.brand img{width:40px;height:40px}
 .brand-name{font:700 17px/1.05 var(--serif);letter-spacing:.04em}.brand-name small{display:block;font:600 9.5px var(--sans);letter-spacing:.26em;color:var(--gold);margin-top:5px}
 .main-nav{display:flex;align-items:center;gap:6px}.main-nav a:not(.btn){padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);transition:.2s}
 .main-nav a:not(.btn):hover,.main-nav a.active{color:var(--text);background:var(--surface)}.main-nav .btn{margin-left:10px}
@@ -29,7 +29,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-hei
 .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
 .hero h1{font-size:clamp(40px,5.6vw,70px);margin-bottom:22px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{margin-top:26px;font-size:13px;color:var(--muted)}
 .hero-art{position:relative;aspect-ratio:1;display:grid;place-items:center;transform-style:preserve-3d;transition:transform .15s ease-out}
-.hero-art img{width:84%;border-radius:28px;box-shadow:0 30px 80px -30px #000,0 0 0 1px var(--line);position:relative;z-index:2}
+.hero-art img{width:78%;position:relative;z-index:2;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
 .ring{position:absolute;border:1px solid var(--line);border-radius:50%}.ring1{inset:2%;animation:spin 40s linear infinite;border-style:dashed}.ring2{inset:-6%;border-color:rgba(212,170,95,.2);animation:spin 60s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 /* sections */
