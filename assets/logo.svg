@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 184 184" role="img" aria-label="Engineered Financial Coach seal">
-  <defs>
-    <linearGradient id="y" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0cf8c"/><stop offset="1" stop-color="#c8963c"/></linearGradient>
-  </defs>
-  <circle cx="100" cy="100" r="88" fill="#0d1814" stroke="url(#y)" stroke-width="5"/>
-  <circle cx="100" cy="100" r="77" fill="none" stroke="#2f8a6c" stroke-width="1.6" opacity=".75"/>
-  <text x="100" y="104" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="46" letter-spacing="2" fill="#e9efeb">EFC</text>
+  <defs><linearGradient id="y" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2b866"/><stop offset="1" stop-color="#b8862f"/></linearGradient></defs>
+  <circle cx="100" cy="100" r="88" fill="#fffdf8" stroke="url(#y)" stroke-width="5"/>
+  <circle cx="100" cy="100" r="77" fill="none" stroke="#1f6b53" stroke-width="1.6" opacity=".55"/>
+  <text x="100" y="104" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="46" letter-spacing="2" fill="#14231d">EFC</text>
   <polyline points="55,148 81,140 100,145 123,128 145,116" fill="none" stroke="url(#y)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="145" cy="116" r="6.5" fill="#f0cf8c"/>
+  <circle cx="145" cy="116" r="6.5" fill="#d4a24a"/>
 </svg>
